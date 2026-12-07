@@ -1385,6 +1385,15 @@
       "session_low": "$40.000",
       "session_avg": "$57.833",
       "session_change": "-0.80%"
+    },
+    {
+      "date": "12/7/2026",
+      "weekly_high": "$70.000",
+      "weekly_low": "$39.000",
+      "session_high": "$70.000",
+      "session_low": "$39.000",
+      "session_avg": "$57.100",
+      "session_change": "-1.27%"
     }
   ],
   "tlc": [
@@ -1657,6 +1666,15 @@
       "session_low": "$11.800",
       "session_avg": "$13.786",
       "session_change": "-3.18%"
+    },
+    {
+      "date": "11/30/2026",
+      "weekly_high": "$16.000",
+      "weekly_low": "$10.500",
+      "session_high": "$16.000",
+      "session_low": "$10.500",
+      "session_avg": "$12.659",
+      "session_change": "-8.18%"
     }
   ]
 }
